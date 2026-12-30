@@ -1,0 +1,1 @@
+Audits license fields in subtitle tooling package.json files from git diff stdin, printing deterministically sorted key=value pairs.
